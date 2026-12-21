@@ -4,14 +4,6 @@
 
 <br/>
 
-### Atmospheric Scientist | Climate Researcher
-
-**Graduate Research & Teaching Assistant**  
-Western Kentucky University  
-NSF Kentucky EPSCoR CLIMBS
-
-<br/>
-
 [![Website](https://img.shields.io/badge/Academic_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pinkrahnanaofosuhene.github.io/)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-3424-8411)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nana-pinkrah-4a4a73212)
@@ -32,13 +24,13 @@ NSF Kentucky EPSCoR CLIMBS
 
 ## About
 
-I am an atmospheric scientist and graduate researcher at Western Kentucky University, specializing in severe-storm environments, climate variability, extreme weather, and machine learning. My research combines atmospheric physics, numerical modeling, statistical analysis, and high-performance computing to investigate how weather and climate extremes vary across space and time and how they may change under future climate conditions.
+I am an atmospheric scientist and graduate researcher at Western Kentucky University, specializing in severe storm environments, climate variability, extreme weather, and machine learning. My research combines atmospheric physics, numerical modeling, statistical analysis, and high-performance computing to investigate how weather and climate extremes vary across space and time and how they may change under future climate conditions.
 
-My current research focuses on the Ohio River Basin and surrounding region as part of the NSF Kentucky EPSCoR CLIMBS project. Using 30 years (1996–2025) of ERA5 reanalysis and NOAA Storm Events data, I have developed a machine-learning framework to estimate the probabilities of reported tornadoes, severe hail, and damaging thunderstorm winds at three-hour intervals. This framework integrates 106 environmental predictors derived from atmospheric profiles, including measures of instability, moisture, vertical wind shear, storm-relative helicity, lapse rates, and composite severe-weather indices. I have evaluated regularized logistic regression, Random Forest, and XGBoost models, with particular attention to class imbalance, probability calibration, model interpretability, and spatial and temporal variations in model performance.
+My current research focuses on the Ohio River Basin and surrounding region as part of the NSF Kentucky EPSCoR CLIMBS project. Using 30 years (1996–2025) of ERA5 reanalysis and NOAA Storm Events data, I have developed a machine-learning framework to estimate the probabilities of reported tornadoes, severe hail, and damaging thunderstorm winds at three-hour intervals. This framework integrates 106 environmental predictors derived from atmospheric profiles, including measures of instability, moisture, vertical wind shear, storm relative helicity, lapse rates, and composite severe-weather indices. I have evaluated regularized logistic regression, Random Forest, and XGBoost models, with particular attention to class imbalance, probability calibration, model interpretability, and spatial and temporal variations in model performance.
 
 I am currently extending this research to dynamically downscaled ERA5 and CMIP6 simulations to investigate how environments favorable for severe storms may change through 2100. This work involves developing computational methods for deriving environmental predictors across historical and future datasets, evaluating model biases, and assessing the reliability of projected changes in severe-storm environments.
 
-Beyond severe weather, my other collaborated research works examines compound drought and heatwave events across the contiguous United States, rising nighttime temperatures and heat exposure in Kentucky, historical heatwave characteristics in Ghana, and climate suitability for tourism in West Africa. I have also contributed to published research on biomass burning and nitrogen dioxide pollution across West Africa.
+Beyond severe weather, my other collaborated research work examines compound drought and heatwave events across the contiguous United States, rising nighttime temperatures and heat exposure in Kentucky, historical heatwave characteristics in Ghana, and climate suitability for tourism in West Africa. I have also contributed to published research on biomass burning and nitrogen dioxide pollution across West Africa.
 
 I conduct large-scale atmospheric data processing on NCAR’s Derecho supercomputer and Casper cluster under Dr. Xingang Fan, as well as the Stampede3 supercomputer at the Texas Advanced Computing Center under Dr. Manmeet Singh. My computational work involves developing reproducible workflows for processing multi-terabyte atmospheric datasets using Python, Fortran, Bash, xarray, MetPy, scikit-learn, XGBoost, NetCDF, and parallel computing. I am also exploring Fortran-based implementations of atmospheric diagnostics to improve computational efficiency.
 
