@@ -128,7 +128,7 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 
 ---
 
-##  Contribution Snake
+##  Contribution
 
 <div align="center">
 
