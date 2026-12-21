@@ -12,12 +12,6 @@
 
 <br/><br/>
 
-![Research](https://img.shields.io/badge/Research-Severe_Storms-1A5276?style=flat-square)
-![Climate](https://img.shields.io/badge/Climate-ERA5_%7C_CMIP6-117864?style=flat-square)
-![Modeling](https://img.shields.io/badge/Modeling-WRF-6C3483?style=flat-square)
-![ML](https://img.shields.io/badge/Machine_Learning-RF_%7C_XGBoost_%7C_LR-D35400?style=flat-square)
-![HPC](https://img.shields.io/badge/HPC-Derecho_%7C_Casper_%7C_Stampede3-2C3E50?style=flat-square)
-
 </div>
 
 ---
