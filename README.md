@@ -53,7 +53,7 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Languages**
 
@@ -128,7 +128,7 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 
 ---
 
-## 🐍 Contribution Snake
+##  Contribution Snake
 
 <div align="center">
 
