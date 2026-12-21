@@ -142,7 +142,7 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 | Year | Title | Status |
 |------|-------|--------|
 | 2024 | Yamba, Amponsah, **Pinkrah** et al. — *Historical Analysis of Heatwaves Prevalence, Frequency, Duration and Intensity in Ghana* | Under Review |
-| 2024 | Yamba, Amponsah, **Pinkrah** — *Characteristics and Long-term Trends of Heatwaves in Northern Ghana* | Published (Ghana Science Association Abstract) |
+| 2024 | Yamba, Amponsah, **Pinkrah** — *Characteristics and Long-term Trends of Heatwaves in Northern Ghana* | Under review (Ghana Science Association Abstract) |
 
 ---
 
