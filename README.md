@@ -4,13 +4,10 @@
 
 <br/>
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nana-pinkrah-4a4a73212)
 [![Website](https://img.shields.io/badge/Academic_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pinkrahnanaofosuhene.github.io/)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-3424-8411)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nana-pinkrah-4a4a73212)
 [![Email](https://img.shields.io/badge/WKU_Email-B22222?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nana.pinkrah843@topper.wku.edu)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinkrahnanaofosuhene9690@gmail.com)
-
-<br/><br/>
 
 </div>
 
