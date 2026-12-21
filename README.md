@@ -1,12 +1,30 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=4A90D9&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Nana+Pinkrah+%F0%9F%8C%8D;Atmospheric+Scientist+%7C+Climate+Researcher;Graduate+Researcher+%40+WKU;Bridging+Science+and+Societal+Resilience" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1800&color=4A90D9&center=true&vCenter=true&width=900&height=65&lines=Hi%2C+I'm+Nana+Ofosuhene+Pinkrah+%F0%9F%8C%8D;Atmospheric+Scientist+%7C+Climate+Researcher;Graduate+Researcher+at+Western+Kentucky+University;Severe+Storms+%7C+Climate+Dynamics+%7C+Extreme+Weather;Machine+Learning+%7C+High-Performance+Computing;Numerical+Weather+Prediction+%7C+Climate+Modeling" alt="Nana Ofosuhene Pinkrah - Atmospheric Scientist" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nana%20Ofosuhene%20Pinkrah-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nana-pinkrah-4a4a73212)
-[![Gmail](https://img.shields.io/badge/Gmail-pinkrahnanaofosuhene9690-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinkrahnanaofosuhene9690@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-PinkrahNanaOfosuhene-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PinkrahNanaOfosuhene)
+### Atmospheric Scientist | Climate Researcher
+
+**Graduate Research & Teaching Assistant**  
+Western Kentucky University  
+NSF Kentucky EPSCoR CLIMBS
+
+<br/>
+
+[![Website](https://img.shields.io/badge/Academic_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pinkrahnanaofosuhene.github.io/)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-3424-8411)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nana-pinkrah-4a4a73212)
+[![Email](https://img.shields.io/badge/WKU_Email-B22222?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nana.pinkrah843@topper.wku.edu)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinkrahnanaofosuhene9690@gmail.com)
+
+<br/><br/>
+
+![Research](https://img.shields.io/badge/Research-Severe_Storms-1A5276?style=flat-square)
+![Climate](https://img.shields.io/badge/Climate-ERA5_%7C_CMIP6-117864?style=flat-square)
+![Modeling](https://img.shields.io/badge/Modeling-WRF-6C3483?style=flat-square)
+![ML](https://img.shields.io/badge/Machine_Learning-RF_%7C_XGBoost_%7C_LR-D35400?style=flat-square)
+![HPC](https://img.shields.io/badge/HPC-Derecho_%7C_Casper_%7C_Stampede3-2C3E50?style=flat-square)
 
 </div>
 
