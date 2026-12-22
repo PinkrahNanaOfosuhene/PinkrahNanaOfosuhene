@@ -117,7 +117,29 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 </div>
 
 ---
+## 📈 Contribution Activity
 
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PinkrahNanaOfosuhene&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+---
+
+##  Contribution
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PinkrahNanaOfosuhene/PinkrahNanaOfosuhene/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PinkrahNanaOfosuhene/PinkrahNanaOfosuhene/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/PinkrahNanaOfosuhene/PinkrahNanaOfosuhene/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+---
 
 
 ## 📚 Publications
