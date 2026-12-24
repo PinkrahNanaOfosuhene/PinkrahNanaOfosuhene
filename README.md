@@ -44,7 +44,7 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 - ERA5 reanalysis and NOAA Storm Events Database
 - Downscaled CMIP6 climate projections
 - Random Forest classification and probability calibration
-- Thermodynamic and kinematic diagnostics including CAPE, CIN, vertical wind shear, storm-relative helicity, lapse rates, and Significant Tornado Parameter
+- Thermodynamic and kinematic diagnostics including CAPE, CIN, vertical wind shear, stormCrelative helicity, lapse rates, and Significant Tornado Parameter
 
 **Computational workflow**
 - Python, Xarray, MetPy, Cartopy, Scikit-learn, NetCDF
