@@ -62,7 +62,7 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 
-**Libraries & Frameworks**
+**Libraries and Frameworks**
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -81,7 +81,7 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 ![ERA5](https://img.shields.io/badge/ERA5_Reanalysis-0277BD?style=for-the-badge&logoColor=white)
 ![CMIP6](https://img.shields.io/badge/CMIP6-00695C?style=for-the-badge&logoColor=white)
 
-**Platforms & Environments**
+**Platforms and Environments**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![NCAR HPC](https://img.shields.io/badge/NCAR_HPC_(Casper%20%7C%20Derecho)-1A237E?style=for-the-badge&logoColor=white)
