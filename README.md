@@ -132,10 +132,11 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 
 ## 🎤 Conference Abstracts & Presentations
 
-| Year | Title | Conference |
-|------|-------|------------|
+| Year | Title | Conference / Repository |
+|------|-------|-------------------------|
 | 2027 | **Pinkrah**, Fan, Suriano et al. — *[Probabilistic Machine Learning Prediction of Tornado, Severe Hail, and Severe Thunderstorm Wind Occurrence Using ERA5 Reanalysis](https://ams.confex.com/ams/107ANNUAL/meetingapp.cgi/Paper/492070)* | 107th AMS Annual Meeting |
 | 2027 | **Pinkrah** & Fan — *[Beyond Aggregate Skill: What Severe-Weather Case Studies Reveal About Probabilistic Machine-Learning Performance](https://ams.confex.com/ams/107ANNUAL/meetingapp.cgi/Paper/498380)* | 107th AMS Annual Meeting |
+| 2026 | **Pinkrah**, Fan, Suriano & Singh — *[Spatiotemporal Variability of ERA5-Derived Severe-Convective Environments and Their Association with Reported Hazards across the Ohio River Basin and Surrounding Region](https://doi.org/10.22541/essoar.15014630)* | ESS Open Archive |
 
 -----
 
