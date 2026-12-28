@@ -120,12 +120,14 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 
 
 
-## 📚 Publications
+## 📚 Publications and Preprints
 
 | Year | Title | Status |
 |------|-------|--------|
-| 2024 | Yamba, Amponsah, **Pinkrah** et al. — *Historical Analysis of Heatwaves Prevalence, Frequency, Duration and Intensity in Ghana* | Under Review |
-| 2024 | Yamba, Amponsah, **Pinkrah** — *Characteristics and Long-term Trends of Heatwaves in Northern Ghana* | Under review (Ghana Science Association Abstract) |
+| 2026 | Asilevi et al. — *[Biomass burning and nitrogen dioxide pollution over West Africa](https://doi.org/10.1038/s43247-026-03701-x)* | Published — Communications Earth & Environment |
+| 2026 | Yamba, Amponsah, **Pinkrah** et al. — *[Escalating Heatwave Activity and Return Periods Across the Climatic Zones of Ghana](https://eartharxiv.org/repository/view/15187/)* | EarthArXiv Preprint |
+| 2025 | Yamba, Amponsah, **Pinkrah** et al. — *[Historical Analysis of Heatwaves Prevalence, Frequency, Duration and Intensity in Ghana](https://doi.org/10.2139/ssrn.5205062)* | SSRN Preprint |
+| 2024 | Yamba, Amponsah, **Pinkrah** — *Characteristics and Long-term Trends of Heatwaves in Northern Ghana* | Ghana Science Association Abstract |
 
 ---
 
@@ -156,7 +158,7 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 - **Science and Technology Head** — Meteorology & Climate Science Students' Association, KNUST *(Aug 2023 – Sep 2024)*
 - **Python Instructor** — Undergraduate workshops in data analysis, visualization & scientific computing, KNUST
 - **ForWEB Advocate** — Weather forecasting early warning & disaster preparedness program, Ghana *(2021 – 2024)*
-- **Daily Weather Forecaster** — Operational forecasts for Kumasi & national summary outlooks, KNUST
+- **Daily Weather Forecaster** — Operational forecasts for Kumasi and national summary outlooks, KNUST
 
 ---
 
