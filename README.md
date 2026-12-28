@@ -126,10 +126,18 @@ My thesis examines environments supportive of tornadoes, large hail, and damagin
 |------|-------|--------|
 | 2026 | Asilevi et al. — *[Biomass burning and nitrogen dioxide pollution over West Africa](https://doi.org/10.1038/s43247-026-03701-x)* | Published — Communications Earth & Environment |
 | 2026 | Yamba, Amponsah, **Pinkrah** et al. — *[Escalating Heatwave Activity and Return Periods Across the Climatic Zones of Ghana](https://eartharxiv.org/repository/view/15187/)* | EarthArXiv Preprint |
-| 2025 | Yamba, Amponsah, **Pinkrah** et al. — *[Historical Analysis of Heatwaves Prevalence, Frequency, Duration and Intensity in Ghana](https://doi.org/10.2139/ssrn.5205062)* | SSRN Preprint |
 | 2024 | Yamba, Amponsah, **Pinkrah** — *Characteristics and Long-term Trends of Heatwaves in Northern Ghana* | Ghana Science Association Abstract |
 
 ---
+
+## 🎤 Conference Abstracts & Presentations
+
+| Year | Title | Conference |
+|------|-------|------------|
+| 2027 | **Pinkrah**, Fan, Suriano et al. — *[Probabilistic Machine Learning Prediction of Tornado, Severe Hail, and Severe Thunderstorm Wind Occurrence Using ERA5 Reanalysis](https://ams.confex.com/ams/107ANNUAL/meetingapp.cgi/Paper/492070)* | 107th AMS Annual Meeting |
+| 2027 | **Pinkrah** & Fan — *[Beyond Aggregate Skill: What Severe-Weather Case Studies Reveal About Probabilistic Machine-Learning Performance](https://ams.confex.com/ams/107ANNUAL/meetingapp.cgi/Paper/498380)* | 107th AMS Annual Meeting |
+
+-----
 
 ## 🎓 Education
 
