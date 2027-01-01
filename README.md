@@ -43,7 +43,7 @@ My thesis examines environments supportive of tornadoes, severe hail, and damagi
 **Core methods and datasets**
 - ERA5 reanalysis and NOAA Storm Events Database
 - Downscaled CMIP6 climate projections
-- Random Forest, XGBoost, and Logistic linear regression classification and probability calibration
+- Random Forest, XGBoost, and Logistic Linear Regression classification and probability calibration
 - Thermodynamic and kinematic diagnostics including CAPE, CIN, vertical wind shear, stormCrelative helicity, lapse rates, and Significant Tornado Parameter.
 
 **Computational workflow**
