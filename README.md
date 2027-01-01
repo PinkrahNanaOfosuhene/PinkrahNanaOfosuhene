@@ -165,7 +165,7 @@ My thesis examines environments supportive of tornadoes, severe hail, and damagi
 ## 🏅 Leadership & Outreach
 
 - **Science and Technology Head** — Meteorology & Climate Science Students' Association, KNUST *(Aug 2023 – Sep 2024)*
-- **Python Instructor** — Undergraduate workshops in data analysis, visualization & scientific computing, KNUST
+- **Python Instructor** — Undergraduate workshops in data analysis, visualization and scientific computing, KNUST
 - **ForWEB Advocate** — Weather forecasting early warning & disaster preparedness program, Ghana *(2021 – 2024)*
 - **Daily Weather Forecaster** — Operational forecasts for Kumasi and national summary outlooks, KNUST
 
