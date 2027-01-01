@@ -38,7 +38,7 @@ I am particularly interested in developing physically interpretable machine-lear
 Western Kentucky University | Aug 2025 - Present  
 Advisor: **Dr. Xingang Fan** | NSF Kentucky EPSCoR CLIMBS
 
-My thesis examines environments supportive of tornadoes, large hail, and damaging winds across the Ohio River Basin using ERA5 reanalysis, NOAA Storm Events, and downscaled CMIP6 climate projections. The project develops event-environment matching and probabilistic machine-learning workflows to evaluate how severe-storm-supportive environments vary across space, time, and future climate scenarios.
+My thesis examines environments supportive of tornadoes, severe hail, and damaging winds across the Ohio River Basin using ERA5 reanalysis, NOAA Storm Events, and downscaled CMIP6 climate projections. The project develops event-environment matching and probabilistic machine-learning workflows to evaluate how severe-storm-supportive environments vary across space, time, and future climate scenarios.
 
 **Core methods and datasets**
 - ERA5 reanalysis and NOAA Storm Events Database
