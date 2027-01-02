@@ -49,7 +49,7 @@ My thesis examines environments supportive of tornadoes, severe hail, and damagi
 **Computational workflow**
 - Python, Xarray, MetPy, Cartopy, Scikit-learn, NetCDF
 - NCAR Derecho and Casper high-performance computing systems
-- PBS batch processing for multi-decadal atmospheric datasets
+- PBS batch processing for multi decadal atmospheric datasets
 
 ---
 
